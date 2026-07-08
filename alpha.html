@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Book Haven | Online Bookstore</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+    }
+
+    body {
+        background-color: #f8f5f0;
+        color: #333;
+    }
+
+    /* Navbar */
+    header {
+        background: #3b2f2f;
+        padding: 18px 8%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        color: #f8d49d;
+        font-size: 28px;
+        font-weight: bold;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 25px;
+        font-size: 16px;
+    }
+
+    nav a:hover {
+        color: #f8d49d;
+    }
+
+
+    /* Hero Section */
+    .hero {
+        height: 80vh;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 8%;
+        background: linear-gradient(
+            rgba(0,0,0,0.5),
+            rgba(0,0,0,0.5)
+        ),
+        url("https://images.unsplash.com/photo-1521587760476-6c12a4b040da")
+        center/cover;
+    }
+
+    .hero-text {
+        color: white;
+        width: 50%;
+    }
+
+    .hero-text h1 {
+        font-size: 55px;
+        margin-bottom: 20px;
+    }
+
+    .hero-text p {
+        font-size: 20px;
+        margin-bottom: 30px;
+    }
+
+    .btn {
+        background: #f8d49d;
+        color: #3b2f2f;
+        padding: 14px 30px;
+        border-radius: 30px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .btn:hover {
+        background: white;
+    }
+
+
+    /* Categories */
+    .categories {
+        padding: 50px 8%;
+        text-align: center;
+    }
+
+    .categories h2 {
+        font-size: 35px;
+        margin-bottom: 30px;
+    }
+
+    .category-container {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+
+    .category {
+        background: white;
+        padding: 25px;
+        width: 200px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px #ddd;
+        margin: 15px;
+        font-size: 20px;
+    }
+
+
+    /* Books */
+    .books {
+        padding: 50px 8%;
+        background: #fff;
+    }
+
+    .books h2 {
+        text-align: center;
+        margin-bottom: 40px;
+        font-size: 35px;
+    }
+
+    .book-container {
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+    }
+
+    .book {
+        background: #f8f5f0;
+        width: 250px;
+        padding: 20px;
+        border-radius: 15px;
+        text-align: center;
+        margin: 15px;
+        transition: 0.3s;
+    }
+
+    .book:hover {
+        transform: translateY(-10px);
+    }
+
+    .book img {
+        width: 150px;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .book h3 {
+        margin: 15px 0 10px;
+    }
+
+    .price {
+        color: #8b4513;
+        font-weight: bold;
+    }
+
+
+    /* Newsletter */
+    .newsletter {
+        padding: 50px;
+        text-align: center;
+        background: #3b2f2f;
+        color: white;
+    }
+
+    .newsletter input {
+        padding: 12px;
+        width: 300px;
+        border-radius: 20px;
+        border: none;
+        margin-top: 20px;
+    }
+
+
+    /* Footer */
+    footer {
+        background: #241b1b;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<header>
+
+    <div class="logo">
+        📚 Book Haven
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Books</a>
+        <a href="#">Categories</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+</header>
+
+
+
+<section class="hero">
+
+    <div class="hero-text">
+
+        <h1>Discover Stories That Inspire</h1>
+
+        <p>
+            Explore thousands of books from fiction,
+            technology, science, and self-development.
+        </p>
+
+        <a class="btn" href="#">
+            Explore Books
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<section class="categories">
+
+<h2>Browse Categories</h2>
+
+<div class="category-container">
+
+<div class="category">
+📖 Fiction
+</div>
+
+<div class="category">
+💻 Technology
+</div>
+
+<div class="category">
+🚀 Science
+</div>
+
+<div class="category">
+🌱 Self Growth
+</div>
+
+</div>
+
+</section>
+
+
+
+
+<section class="books">
+
+<h2>Featured Books</h2>
+
+
+<div class="book-container">
+
+
+<div class="book">
+
+<img src="https://covers.openlibrary.org/b/id/10523338-L.jpg">
+
+<h3>The Alchemist</h3>
+
+<p>Paulo Coelho</p>
+
+<p class="price">
+₹399
+</p>
+
+</div>
+
+
+
+<div class="book">
+
+<img src="https://covers.openlibrary.org/b/id/8231856-L.jpg">
+
+<h3>Atomic Habits</h3>
+
+<p>James Clear</p>
+
+<p class="price">
+₹499
+</p>
+
+</div>
+
+
+
+
+<div class="book">
+
+<img src="https://covers.openlibrary.org/b/id/240727-L.jpg">
+
+<h3>Clean Code</h3>
+
+<p>Robert C. Martin</p>
+
+<p class="price">
+₹699
+</p>
+
+</div>
+
+
+
+</div>
+
+</section>
+
+
+
+
+<section class="newsletter">
+
+<h2>
+Join Our Reading Community
+</h2>
+
+<p>
+Get updates about new arrivals and discounts
+</p>
+
+<input type="email" placeholder="Enter your email">
+
+
+</section>
+
+
+
+
+<footer>
+
+<p>
+© 2026 Book Haven | Every book opens a new world 📚
+</p>
+
+</footer>
+
+
+
+</body>
+</html>
